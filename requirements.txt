@@ -1,6 +1,6 @@
 streamlit
 edge-tts
-moviepy==1.0.3
-pillow==9.5.0
+moviepy
+pillow
 groq
 yt-dlp
