@@ -2,6 +2,10 @@ import os
 import json
 import asyncio
 import textwrap
+import PIL.Image
+if not hasattr(PIL.Image, "ANTIALIAS"):
+    PIL.Image.ANTIALIAS = PIL.Image.Resampling.LANCZOS
+
 import streamlit as st
 import edge_tts
 import yt_dlp
