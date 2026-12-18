@@ -41,7 +41,8 @@ with st.expander("1. Language, Voice & Video Length", expanded=True):
     }
     voice_label = st.selectbox("Pick AI Voice", voice_map[language])
     voice_choice = voice_label.split(" ")[0]
-    voice_speed = st.select_slider("Voice Speed", options=["+0%", "+8%", "+15%", "+22%"], value="+12%")
+    voice_speed = st.select_slider("Voice Speed", options=["+0%", "+8%", "+15%", "+22%"], value="+15%")
+
 
 with st.expander("2. Product Details & Affiliate Conversion Boosters", expanded=True):
     product_name = st.text_input("Product Name", placeholder="e.g. KENT Ultra 4L Air Fryer")
